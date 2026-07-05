@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Quickly and accurately calculate interest rates on loans with our easy-to-use interest rate calculator. Determine the interest you'll pay and make informed financial decisions. Try our free online calculator now.">
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <link rel="stylesheet" href="style.css">
+  <title>Interest Rate Calculator - Quickly Calculate Interest on Loans</title>
+</head>
+<body>
+  <nav>
+    <a href="#">Interest Rate Calculator</a>
+  </nav>
+
+  <div class="container">
+    <h1>Interest Rate Calculator</h1>
+
+    <div class="form-group">
+      <label for="principal">Principal Amount ($)</label>
+      <input type="number" id="principal" placeholder="Enter principal amount" min="0">
+    </div>
+
+    <div class="form-group">
+      <label for="rate">Interest Rate (%)</label>
+      <input type="number" id="rate" placeholder="Enter interest rate" min="0">
+    </div>
+
+    <div class="form-group">
+      <label for="time">Time (Years)</label>
+      <input type="number" id="time" placeholder="Enter time in years" min="0">
+    </div>
+
+    <button onclick="calculate()">Calculate</button>
+
+    <div id="result"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
